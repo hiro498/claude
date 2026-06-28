@@ -2,27 +2,27 @@ import Link from "next/link";
 
 export default function HomePage() {
   return (
-    <div className="max-w-2xl mx-auto py-16 text-center space-y-6">
-      <h1 className="text-3xl font-bold text-gray-900">Hydra SEO Platform</h1>
-      <p className="text-gray-500">Sprint08 — Keyword Discovery</p>
-      <div className="flex justify-center gap-4 flex-wrap">
+    <div className="flex flex-col gap-8">
+      <div>
+        <h1 className="text-3xl font-bold text-gray-900">Hydra</h1>
+        <p className="text-gray-500 mt-1">広告戦略OS</p>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl">
+        <Link
+          href="/projects"
+          className="bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-brand-300 transition-all"
+        >
+          <h2 className="text-base font-semibold text-gray-900">プロジェクト</h2>
+          <p className="text-sm text-gray-500 mt-1">プロジェクトの管理・作成</p>
+        </Link>
+
         <Link
           href="/keywords"
-          className="px-6 py-3 bg-brand-600 text-white rounded-md hover:bg-brand-700 font-medium transition-colors"
+          className="bg-white border border-gray-200 rounded-lg p-5 hover:shadow-sm hover:border-brand-300 transition-all"
         >
-          キーワード管理
-        </Link>
-        <Link
-          href="/keywords/discovery"
-          className="px-6 py-3 bg-white text-brand-600 border border-brand-600 rounded-md hover:bg-brand-50 font-medium transition-colors"
-        >
-          キーワードを発見する
-        </Link>
-        <Link
-          href="/keywords/groups"
-          className="px-6 py-3 bg-white text-gray-700 border border-gray-300 rounded-md hover:bg-gray-50 font-medium transition-colors"
-        >
-          グループ管理
+          <h2 className="text-base font-semibold text-gray-900">キーワード</h2>
+          <p className="text-sm text-gray-500 mt-1">キーワード管理・発見</p>
         </Link>
       </div>
     </div>

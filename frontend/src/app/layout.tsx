@@ -20,6 +20,7 @@ export default function RootLayout({
             <header className="bg-white border-b border-gray-200 px-6 py-4 flex items-center gap-4">
               <span className="text-xl font-bold text-brand-600">Hydra</span>
               <nav className="flex items-center gap-4 text-sm text-gray-600">
+                <a href="/projects" className="hover:text-brand-600 transition-colors">プロジェクト</a>
                 <a href="/keywords" className="hover:text-brand-600 transition-colors">キーワード管理</a>
                 <a href="/keywords/discovery" className="hover:text-brand-600 transition-colors">キーワード発見</a>
                 <a href="/keywords/groups" className="hover:text-brand-600 transition-colors">グループ管理</a>
